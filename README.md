@@ -1,5 +1,7 @@
 # Plan My Yatra
 
+**Live app: <https://plan-my-yatra-klam.onrender.com>** (free hosting, so the first visit can take about a minute)
+
 A guide to **Uttarakhand**: its dhams, temples, towns, villages and treks, built to learn
 LLMs, prompting, Pydantic, agents, guardrails, evals and system design. Chat with
 **Yatra Mitra**, search villages, plan your days and request a registered local guide.
