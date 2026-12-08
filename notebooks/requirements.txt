@@ -1,0 +1,4 @@
+# Google Gen AI SDK (talks to Gemini models with a Google AI Studio key)
+google-genai>=3.7,<4
+# Loads settings from the .env file
+python-dotenv>=1.0

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+data/
+logs/
+backups/
+desktop.ini
+.claude/
+*.db
+.streamlit/secrets.toml

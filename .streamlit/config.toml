@@ -1,0 +1,49 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# "Devbhoomi": deodar green, river teal, warm sand and temple gold.
+[theme]
+# Mukta and Yatra One both include Devanagari, so Hindi looks as good as English.
+font = "Mukta:https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap"
+headingFont = "'Yatra One':https://fonts.googleapis.com/css2?family=Yatra+One&display=swap"
+headingFontWeights = [400, 400, 400, 400, 400, 400]
+baseRadius = "14px"
+buttonRadius = "full"
+chartCategoricalColors = ["#1F6F5C", "#2F7FA3", "#C8912E", "#6B8F3A", "#8C6A9E", "#B06A4F"]
+
+[theme.light]
+primaryColor = "#1F6F5C"
+linkColor = "#1D6A8C"
+backgroundColor = "#FBF8F2"
+secondaryBackgroundColor = "#F0EADF"
+textColor = "#1E2D2D"
+borderColor = "#DDD3C2"
+
+[theme.light.sidebar]
+backgroundColor = "#143C37"
+secondaryBackgroundColor = "#1E524A"
+textColor = "#F6F1E7"
+borderColor = "#2E655B"
+primaryColor = "#2A8A72"
+linkColor = "#F6CE7A"
+
+[theme.dark]
+primaryColor = "#2A8A72"
+linkColor = "#E9B44C"
+backgroundColor = "#0E1A1B"
+secondaryBackgroundColor = "#172A2A"
+textColor = "#EEF3EF"
+borderColor = "#264141"
+
+[theme.dark.sidebar]
+backgroundColor = "#102524"
+secondaryBackgroundColor = "#1A3534"
+textColor = "#EEF3EF"
+borderColor = "#264141"

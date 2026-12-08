@@ -1,0 +1,22 @@
+# Settings for hosting on Render. Values marked "sync: false" are typed into Render's own page, never here.
+services:
+  - type: web
+    name: plan-my-yatra
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python run.py
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.4"
+      - key: GEMINI_MODEL
+        value: gemini-3.1-flash-lite
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEOAPIFY_API_KEY
+        sync: false
+      - key: MONGODB_URI
+        sync: false
+      - key: CONTACT_EMAIL
+        sync: false

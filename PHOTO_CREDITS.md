@@ -1,0 +1,95 @@
+# Photo credits
+
+Photos are from Wikimedia Commons, cropped to fit. The app shows this list under "Photo credits".
+
+- Adi Kailash: [Pradip4india](https://commons.wikimedia.org/wiki/File:Adi_Kailash.jpg), CC BY-SA 4.0
+- Almora: [Travelling Slacker](https://commons.wikimedia.org/wiki/File:Almora_Uttarakhand_India_2013.jpg), CC BY 2.0
+- Auli, India: [Vaibhav 369](https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg), CC BY-SA 4.0
+- Badrinath: [Arpita Tripathy](https://commons.wikimedia.org/wiki/File:Badrinath_Temple-_Uttarakhand.jpg), CC BY-SA 4.0
+- Badrinath Temple: [Anubha khare](https://commons.wikimedia.org/wiki/File:Badrinath_Temple_,_Uttarakhand.jpg), CC BY-SA 4.0
+- Bageshwar: [Original: Harshit SR Derivative work: UnpetitproleX](https://commons.wikimedia.org/wiki/File:Town_of_Bageshwar,_Uttarakhand,_India_in_the_evening_(edit).jpg), CC BY 4.0
+- Bagnath Temple: [User:ArmouredCyborg](https://commons.wikimedia.org/wiki/File:Bagnath_Temple_at_Bageshwar_Uttrakhand_-_panoramio_(Cropped).jpg), CC BY-SA 3.0
+- Baijnath, Uttarakhand: [Shikharsaxena1618](https://commons.wikimedia.org/wiki/File:Baijnath_Dham_with_Himalayas_in_the_backdrop.jpg), CC BY-SA 3.0
+- Bhimtal: [Krishan09](https://commons.wikimedia.org/wiki/File:Bhimtal_Lake.jpg), CC BY-SA 4.0
+- Binsar Wildlife Sanctuary: [SudiptoDutta](https://commons.wikimedia.org/wiki/File:Binsar_Oak_Forests.JPG), CC BY-SA 3.0
+- Champawat: [WhiteRaven335](https://commons.wikimedia.org/wiki/File:Champawat_town.jpg), CC BY-SA 4.0
+- Chandi Devi Temple, Haridwar: [World8115](https://commons.wikimedia.org/wiki/File:Chandi_Devi_Mandir,Haridwar.JPG), CC BY 3.0
+- Chandrabadani Devi: [Daamansingh](https://commons.wikimedia.org/wiki/File:Chandrabadni_Mandir.jpg), CC BY-SA 3.0
+- Chaukori: [Shubhachemu](https://commons.wikimedia.org/wiki/File:Himalayan_range_Chaokori.jpg), CC BY-SA 4.0
+- Chopta: [Alok](https://commons.wikimedia.org/wiki/File:Chopta,_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg), CC BY-SA 3.0
+- Dayara Bugyal: [Vaibhav78545](https://commons.wikimedia.org/wiki/File:Dayara_Bugyal.jpg), CC BY-SA 4.0
+- Dehradun: [Anandsingh444](https://commons.wikimedia.org/wiki/File:Dehradun_view_from_maggi_point.jpg), CC BY-SA 4.0
+- Deoria Tal: [Senthilnath G T, XS. Gtsenthilnath at English Wikipedia](https://commons.wikimedia.org/wiki/File:Deoria_Tal_Chandrashila_Chaukamba_reflection.jpg), CC BY-SA 3.0
+- Devprayag: [AjitK332](https://commons.wikimedia.org/wiki/File:AjitHota_BirthPlaceOfGanges.jpg), CC BY-SA 4.0
+- Dhanaulti: [Alok Prasad](https://commons.wikimedia.org/wiki/File:Dhanaulti_2.jpg), CC BY-SA 3.0
+- Dhari Devi: [Aloak1](https://commons.wikimedia.org/wiki/File:Dhari_Devi.jpg), CC BY-SA 3.0
+- Dodital: [Sumita Roy Dutta](https://commons.wikimedia.org/wiki/File:Dodital_Lake_Uttarakhand_India_2017DSCN4898.jpg), CC BY-SA 4.0
+- Dwarahat: [Charles F. Xavier Xth](https://commons.wikimedia.org/wiki/File:Dwarahat,_Almora.jpg), CC BY-SA 4.0
+- Gangotri: [Dhwani Shree](https://commons.wikimedia.org/wiki/File:Gangotri_(ganga_river).jpg), CC BY-SA 4.0
+- Garhwal division: [Ayushmanik](https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_with_Snow_Covered_Mountains_in_Background.jpg), CC BY-SA 4.0
+- Gauri Kund: [Prateek as a traveller](https://commons.wikimedia.org/wiki/File:Gaurikund_trail.jpg), CC BY-SA 4.0
+- Gomukh: [Barry Silver from Tokyo](https://commons.wikimedia.org/wiki/File:View_of_Gaumukh.jpg), CC BY 2.0
+- Govindghat: [Alokprasad](https://commons.wikimedia.org/wiki/File:Govindghat1.jpg), CC BY 3.0
+- Gurdwara Hemkund Sahib: [Satbir 4](https://commons.wikimedia.org/wiki/File:Hemkunt-003.jpg), Public domain
+- Haldwani: [ArmouredCyborg](https://commons.wikimedia.org/wiki/File:Tikonia_Haldwani_02.jpg), CC BY-SA 4.0
+- Har Ki Doon: [Metanish](https://commons.wikimedia.org/wiki/File:Har_Ki_Dun.jpg), CC BY-SA 4.0
+- Haridwar: [pavankunar](https://commons.wikimedia.org/wiki/File:Ganga_aarti_haridwar_01.jpg), CC BY-SA 4.0
+- Haridwar Kumbh Mela: [Coupdoeil / Philipp Eyer](https://commons.wikimedia.org/wiki/File:Third_Shahi_Snan_in_Hari_Ki_Pauri.jpg), CC BY-SA 3.0
+- Jim Corbett National Park: [Soumyajit Nandy](https://commons.wikimedia.org/wiki/File:Bengal-Tiger_Corbett_Uttarakhand_Dec-2013.jpg), CC BY-SA 3.0
+- Joshimath: [Rohanshah657](https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Joshimath_town_on_mountain_slope.jpg), CC BY-SA 4.0
+- Kainchi Dham: [25 Cents FC](https://commons.wikimedia.org/wiki/File:Early_morning_Glimpse_of_Kainchi_Dham_Nainital_2023.jpg), CC BY-SA 3.0
+- Kaliyar Sharif: [Zuck28](https://commons.wikimedia.org/wiki/File:Dome_of_Dargah_Sabir_Pak_Kaliyari.jpg), CC BY 4.0
+- Kalpeshwar: [rolling on](https://commons.wikimedia.org/wiki/File:Kalpehswar.jpg), CC BY 2.0
+- Karnaprayag: [Fowler&amp;fowler «Talk»](https://commons.wikimedia.org/wiki/File:KarnaprayagConfluence.JPG), CC BY-SA 3.0
+- Katarmal: [Dr.GunjanPandey](https://commons.wikimedia.org/wiki/File:Sun_temple_-_Katarmal.jpg), CC BY-SA 4.0
+- Kathgodam: [Belur Ashok from Secunderabad, India](https://commons.wikimedia.org/wiki/File:KGM_-_DDN_Exp._(36636768836).jpg), CC BY 2.0
+- Kausani: [Abhijit Kar Gupta from Kolkata, India](https://commons.wikimedia.org/wiki/File:Sunrise_from_Kausani,_Almora,_Uttarakhand,_India.jpg), CC BY 2.0
+- Kedarkantha: [Kanthi Kiran](https://commons.wikimedia.org/wiki/File:Kedarkantha_Peak.jpg), CC BY-SA 4.0
+- Kedarnath: [Samadolfo](https://commons.wikimedia.org/wiki/File:Kedarnath_View1.jpg), CC BY-SA 3.0
+- Kedarnath Temple: [Shivam Kumar 766](https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg), CC BY-SA 4.0
+- Kotdwar: [Hitman agent 47 fan](https://commons.wikimedia.org/wiki/File:Sidhbali_Mandir,_Kotdwara.jpg), CC0
+- Kumaon division: [Harshit SR](https://commons.wikimedia.org/wiki/File:Time_lapse_shot_of_Trishul_peak.jpg), CC BY-SA 4.0
+- Lakhamandal: [Bpmnnit](https://commons.wikimedia.org/wiki/File:Lakhamandal_Temple.jpg), CC BY-SA 3.0
+- Lansdowne, India: [Ravi krishnan gupta](https://commons.wikimedia.org/wiki/File:Lansdowne_Landscape.jpg), CC BY-SA 4.0
+- Lohaghat: [ArmouredCyborg](https://commons.wikimedia.org/wiki/File:Lohaghat_Market.jpg), CC BY-SA 4.0
+- Madhyamaheshwar: [Bodhisattwa](https://commons.wikimedia.org/wiki/File:Madhyamaheshwar_Temple,_Uttarakhand.JPG), CC BY-SA 4.0
+- Mahasu Devta Temple: [Gagandeepsinghddn](https://commons.wikimedia.org/wiki/File:Mahasu_Devta,_Hanol._Uttarakhand.jpg), CC BY-SA 4.0
+- Mana, Chamoli: [Deepak 13](https://commons.wikimedia.org/wiki/File:India_lsat_village.jpg), CC BY-SA 4.0
+- Mansa Devi Temple, Haridwar: [Ekabhishek](https://commons.wikimedia.org/wiki/File:Mansa_Devi_Temple,_Haridwar.JPG), CC BY-SA 3.0
+- Mukteshwar: [ParthaPratimNath](https://commons.wikimedia.org/wiki/File:Chauli_Ki_Jali,_Mukteshwar.jpg), CC BY-SA 4.0
+- Munsiari: [Ashish Gupta from Noida, India](https://commons.wikimedia.org/wiki/File:Munsiari_IMG_20160617_132452119_(32987221606).jpg), CC BY 2.0
+- Mussoorie: [Paul Hamilton](https://commons.wikimedia.org/wiki/File:Mussoorie_Snow_Over_Dehradun_(14831297545).jpg), CC BY-SA 2.0
+- Nainital: [Skalvanov](https://commons.wikimedia.org/wiki/File:Nainital_metro.jpg), CC BY-SA 4.0
+- Nanda Devi: [Sumod K Mohan](https://commons.wikimedia.org/wiki/File:Mt._Nanda_Devi.jpg), CC BY-SA 4.0
+- Nanda Devi Raj Jat: [Rajat7878](https://commons.wikimedia.org/wiki/File:A_grand_welcome_to_Maa_Nanda_(Badhaan,Dasholi,_Band)_%26_Jwalpa_Devi_Lwani_in_Wan_village_during_Nanda_Badijaat_2026.jpg), CC0
+- Nandaprayag: [Fowler&amp;fowler «Talk»](https://commons.wikimedia.org/wiki/File:NandprayagConfluence.JPG), CC BY-SA 3.0
+- New Tehri: [Rahul upreti](https://commons.wikimedia.org/wiki/File:New_tehri.jpg), CC BY-SA 4.0
+- Nilkanth Mahadev: [Rahuldewangan](https://commons.wikimedia.org/wiki/File:NeelKanth_Mahadev_Temple.JPG), Public domain
+- Om Parvat: [Pradip4india](https://commons.wikimedia.org/wiki/File:Om_Parvat_Mountain.jpg), CC BY-SA 4.0
+- Panch Kedar: [Ms Sarah Welch](https://commons.wikimedia.org/wiki/File:A_map_showing_the_Panch_Kedar_Hindu_Tirtha_sites,_Uttarakhand_India.jpg), CC BY 4.0
+- Patal Bhuvaneshwar: [Lalitgupta isgec](https://commons.wikimedia.org/wiki/File:Patal_Bhuvneshwar-2-Kumoun.jpg), CC BY-SA 4.0
+- Pauri: [Navdeep Gusain](https://commons.wikimedia.org/wiki/File:Pauri_City.jpg), CC BY-SA 4.0
+- Pindari Glacier: [Yann ( talk )](https://commons.wikimedia.org/wiki/File:Pindari_glacier,_Uttarakhand,_India.jpg), CC BY-SA 4.0
+- Pithoragarh: [Sachin Bhatt](https://commons.wikimedia.org/wiki/File:Pithoragarh_Sunrise.jpg), CC BY-SA 4.0
+- Rajaji National Park: [Subhajit Saha](https://commons.wikimedia.org/wiki/File:IE_Rajaji.jpg), CC BY-SA 4.0
+- Ramnagar, Uttarakhand: [Anamdas](https://commons.wikimedia.org/wiki/File:Kosi_River,_Jim_Corbett_National_Park,_Ramnagar,_Uttarakhand.jpeg), CC BY-SA 3.0
+- Rishikesh: [VK1983](https://commons.wikimedia.org/wiki/File:Trayambakeshwar_Temple_VK.jpg), CC BY-SA 4.0
+- Roopkund: [Schwiki](https://commons.wikimedia.org/wiki/File:Roopkund_Lake.jpg), CC BY-SA 4.0
+- Rudranath: [rolling on](https://commons.wikimedia.org/wiki/File:Rudranath_temple.jpg), CC BY-SA 2.0
+- Rudraprayag: [Mukerjee](https://commons.wikimedia.org/wiki/File:P1000137-41-rudraprayag-pano-g.jpg), CC BY-SA 3.0
+- Rudrapur, Uttarakhand: [RaviVerma2018](https://commons.wikimedia.org/wiki/File:Radisson,_rudrapur_2015.jpg), CC BY-SA 4.0
+- Sankri: [Himalayanwarrior](https://commons.wikimedia.org/wiki/File:Base_of_Kedarkantha_trek.jpg), CC0
+- Sapta Badri: [The original uploader was Priyanath at English Wikipedia .](https://commons.wikimedia.org/wiki/File:Badrinath_temple.jpg), CC BY-SA 3.0
+- Satopanth Tal: [Soumit ban](https://commons.wikimedia.org/wiki/File:Spt20.JPG), Public domain
+- Surkanda Devi: [MatSwiki](https://commons.wikimedia.org/wiki/File:Surkanda_devi.jpg), CC BY-SA 4.0
+- Tapkeshwar Temple: [Rajatkantib](https://commons.wikimedia.org/wiki/File:Hanuman_Idol_at_Tapkeshwar_Temple..jpg), CC BY-SA 4.0
+- Tehri Dam: [Dr Vikramjit Kakati](https://commons.wikimedia.org/wiki/File:Tehri_Dam_India.jpg), CC BY-SA 4.0
+- Triyuginarayan Temple: [Shaq774](https://commons.wikimedia.org/wiki/File:Triyuginarayan_Temple.jpg), CC BY-SA 4.0
+- Tungnath: [Varun Shiv Kapur](https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg), CC BY 2.0
+- Ukhimath: [Vvnataraj](https://commons.wikimedia.org/wiki/File:Ukhimath.jpg), CC BY-SA 3.0
+- Uttarakhand: [Shivam Kumar 766](https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg), CC BY-SA 4.0
+- Uttarkashi: [Tapaiko chettri](https://commons.wikimedia.org/wiki/File:Uttarkashi-Uttarakhand.jpg), CC0
+- Valley of Flowers National Park: [Original: Rohit Sharma Derivative work: UnpetitproleX](https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg), CC BY-SA 4.0
+- Vishnuprayag: [Fowler&amp;fowler at English Wikipedia](https://commons.wikimedia.org/wiki/File:Dhauliganga_at_Vishnuprayag.jpg), CC BY-SA 3.0
+- Yamunotri: [Atarax42](https://commons.wikimedia.org/wiki/File:Yamuna_at_Yamunotri.JPG), CC BY-SA 3.0
+- Yamunotri Temple: [Atarax42](https://commons.wikimedia.org/wiki/File:Yamunotri_temple_and_ashram.jpg), CC BY-SA 3.0

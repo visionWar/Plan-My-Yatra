@@ -1,0 +1,25 @@
+Create a day-by-day travel itinerary for Uttarakhand.
+
+TRIP DETAILS
+- Today: {today}
+- Destination: {destination}
+- Starting from: {origin}
+- Number of days: {days}
+- Travellers: {travellers}
+- Total budget: Rs {budget}
+- Interests: {interests}
+
+REFERENCE (facts you may rely on)
+{reference}
+
+FORMAT
+For each day: a heading "Day N: <theme>", then Morning / Afternoon / Evening bullets.
+End with a "Budget split" table (travel from origin and back, stay, food, local travel, tickets, buffer).
+Give each as a range, and state the total range.
+
+RULES
+- If the destination is normally closed or hard to reach at this time of year, say so first and suggest an alternative.
+- Plan gentle days at high altitude and allow for slow mountain roads.
+- Give approximate costs as ranges, never exact prices.
+- Never invent bus or train numbers or timings.
+- If the budget is too low for this trip, say so honestly and suggest what to cut.

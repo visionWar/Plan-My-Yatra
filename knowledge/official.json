@@ -1,0 +1,18 @@
+{
+  "links": [
+    {"topic": "registration", "name": "Char Dham yatra registration", "url": "https://registrationandtouristcare.uk.gov.in", "note": "Uttarakhand government portal. Register before the yatra."},
+    {"topic": "helicopter", "name": "IRCTC HeliYatra", "url": "https://heliyatra.irctc.co.in", "note": "Official helicopter seat booking. Needs a yatra registration number."},
+    {"topic": "bus", "name": "UTC online bus booking", "url": "https://www.utconline.uk.gov.in/Home.aspx", "note": "Uttarakhand Transport Corporation, the government bus service."},
+    {"topic": "train", "name": "IRCTC train tickets", "url": "https://www.irctc.co.in", "note": "Indian Railways bookings."},
+    {"topic": "stay", "name": "GMVN rest houses (Garhwal)", "url": "https://gmvnonline.com/", "note": "Government tourist rest houses in Garhwal, including the Char Dham route."},
+    {"topic": "stay", "name": "KMVN rest houses (Kumaon)", "url": "https://www.kmvn.in/booking", "note": "Government tourist rest houses in Kumaon."},
+    {"topic": "tourism", "name": "Uttarakhand Tourism", "url": "https://uttarakhandtourism.gov.in", "note": "Official tourism department."}
+  ],
+  "season": "The Char Dham temples (Badrinath, Kedarnath, Gangotri, Yamunotri) are open only from about April or May to October or November and are closed through winter. Exact opening and closing dates are announced every year, so check the official registration portal.",
+  "winter_seats": {
+    "Badrinath": "Winter worship is at Pandukeshwar and the Narsingh Temple in Joshimath.",
+    "Kedarnath": "Winter worship is at the Omkareshwar Temple in Ukhimath.",
+    "Gangotri": "Winter worship is at Mukhba village.",
+    "Yamunotri": "Winter worship is at Kharsali village."
+  }
+}

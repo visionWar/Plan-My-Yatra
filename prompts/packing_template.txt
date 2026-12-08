@@ -1,0 +1,16 @@
+Make a packing checklist for this Uttarakhand trip.
+
+TRIP
+- Destination: {destination}
+- Month: {month}
+- Days: {days}
+- Activities: {activities}
+
+REFERENCE (facts you may rely on)
+{reference}
+
+FORMAT
+Group items under these headings: Clothes, Documents, Health, Gadgets, Activity gear.
+Each item on its own line starting with "[ ]".
+Add one line at the end: "Weather note:" with what to expect in that month (typical, not a forecast).
+Keep it under 40 items.
