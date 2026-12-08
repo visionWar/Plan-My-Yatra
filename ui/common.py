@@ -437,6 +437,14 @@ def jump_to(name: str) -> None:
             f'?.scrollIntoView({{behavior:"smooth",block:"start"}})</script>', unsafe_allow_javascript=True)
 
 
+def scroll_to_top() -> None:
+    """For pages without a photo banner. The front door may have been left scrolled down.
+    Done again shortly after, because the page can move while it is still filling in."""
+    st.html('<div class="pmy-top"></div><script>{const mark = document.querySelector(".pmy-top"); '
+            'const up = () => { for (let box = mark; box; box = box.parentElement) box.scrollTop = 0 }; '
+            '[0, 300, 900, 1800].forEach(wait => setTimeout(up, wait))}</script>', unsafe_allow_javascript=True)
+
+
 def show_flash() -> None:
     if message := st.session_state.pop("flash", None):
         st.success(message, icon=":material/celebration:")

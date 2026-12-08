@@ -83,3 +83,5 @@ if not mode:
 if page not in [pages[name] for name in wanted]:  # e.g. just switched sides
     st.switch_page(pages[wanted[0]])
 page.run()
+if st.session_state.pop("to_top", False):  # just came in, and no photo banner has used this yet
+    common.scroll_to_top()

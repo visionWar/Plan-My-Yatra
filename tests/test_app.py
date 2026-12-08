@@ -390,8 +390,10 @@ def test_weather_is_read_and_cached(monkeypatch):
         {"current": {"temperature_2m": 5, "weather_code": 71}, "daily": daily}))
     live._weather_cache.clear()
     assert live.weather("Ghansali")["now"]["sky"] == "Light snow"
-    live.weather("Ghansali")
+    report = live.weather("Ghansali")
     assert len(calls) == 1
+    link = f"(Source: [{report['source']}]({report['source_link']}))"  # a link the guard must keep
+    assert guardrails.check_output(link, [report]) == link
     live._weather_cache.clear()
 
 

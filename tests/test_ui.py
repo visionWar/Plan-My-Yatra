@@ -370,6 +370,14 @@ def test_sign_up_asks_for_details_and_goes_to_the_right_side(monkeypatch, door, 
         assert "Search Uttarakhand" in labels(page)
 
 
+@pytest.mark.parametrize("role,door", [("admin", "I'm a traveller"), ("guide", "I'm a local guide"),
+                                       ("tourist", "I'm a traveller")])
+def test_every_side_starts_at_the_top_after_signing_in(monkeypatch, role, door):
+    page = front_door(monkeypatch, role)
+    enter(page, door)
+    assert "to_top" not in page.session_state  # used up: by the photo banner, or by the app itself
+
+
 # The dashboard links to the other pages, so it is covered by test_partners_get_their_own_portal.
 @pytest.mark.parametrize("name", ["approvals", "listings", "bookings", "users"])
 def test_every_admin_page_draws(monkeypatch, name):

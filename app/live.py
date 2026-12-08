@@ -108,7 +108,8 @@ def weather(name: str, district: str = "") -> dict:
                       "rain_chance_percent": daily["precipitation_probability_max"][i],
                       "snow_cm": daily["snowfall_sum"][i]} for i, day in enumerate(daily["time"])]})
         _weather_cache[key] = saved
-    return {"place": spot["name"], "district": spot["district"], **saved[1], "source": "Open-Meteo.com"}
+    return {"place": spot["name"], "district": spot["district"], **saved[1], "source": "Open-Meteo.com",
+            "source_link": "https://open-meteo.com/"}
 
 
 def maps_ready() -> bool:
